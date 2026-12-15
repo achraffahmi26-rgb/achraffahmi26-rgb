@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img" aria-label="Projects">
+
+<style>
+  .bg { fill: #0d1117; }
+  .card { fill: #161b22; stroke: #30363d; }
+  .txt { fill: #e6edf3; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .muted { fill: #8b949e; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SF Mono', Consolas, monospace; }
+  .sq { opacity: 0; animation: pop .35s ease forwards; }
+  .fade { opacity: 0; animation: pop .7s ease forwards; }
+  .float { animation: floaty 5s ease-in-out infinite alternate; }
+  .pulse { animation: pulse 2.6s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .role { opacity: 0; animation: rolecycle 9s ease infinite; }
+  .scan { animation: scan 3.2s ease-in-out infinite alternate; }
+  @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+  @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+  @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
+  @keyframes rolecycle { 0% { opacity: 0; transform: translateY(8px);} 6%,30% { opacity: 1; transform: translateY(0);} 36%,100% { opacity: 0; transform: translateY(-8px);} }
+  @keyframes scan { from { transform: translateX(0); opacity: .0;} 15% {opacity:.55;} 85% {opacity:.55;} to { transform: translateX(560px); opacity: 0;} }
+  @media (prefers-color-scheme: light) {
+    .bg { fill: #ffffff; } .card { fill: #f6f8fa; stroke: #d0d7de; }
+    .txt { fill: #1f2328; } .muted { fill: #59636e; }
+  }
+</style>
+
+<rect class="bg" width="900" height="252" rx="16"/>
+<rect x="40" y="32" width="11" height="11" rx="2.5" fill="#39d353"/>
+<text class="txt" x="60" y="43" font-size="17" font-weight="700">projects</text>
+<text class="muted mono" x="140" y="43" font-size="13.5">pinned work, real builds</text>
+<g class="fade" style="animation-delay:0.25s">
+  <rect class="card" x="40" y="70" width="268" height="150" rx="12"/>
+  <path d="M60 102 v-8 a4 4 0 0 1 4-4 h34 l8 10 h40 a4 4 0 0 1 4 4 v6 z" fill="#d29922" opacity="0.9"/>
+  <text class="mono" x="60" y="138" font-size="15.5" font-weight="700" fill="#4493f8">tax-revenue-tracker</text>
+  <text class="muted" x="60" y="164" font-size="13.5">Django system for tracking tax revenue</text>
+  <circle cx="66" cy="196" r="6" fill="#39d353"/>
+  <text class="muted mono" x="80" y="201" font-size="12.5">Django · Python · SQL</text>
+</g>
+<g class="fade" style="animation-delay:0.50s">
+  <rect class="card" x="324" y="70" width="268" height="150" rx="12"/>
+  <path d="M344 102 v-8 a4 4 0 0 1 4-4 h34 l8 10 h40 a4 4 0 0 1 4 4 v6 z" fill="#d29922" opacity="0.9"/>
+  <text class="mono" x="344" y="138" font-size="15.5" font-weight="700" fill="#4493f8">hospital-management</text>
+  <text class="muted" x="344" y="164" font-size="13.5">Hospital management application</text>
+  <circle cx="350" cy="196" r="6" fill="#39d353"/>
+  <text class="muted mono" x="364" y="201" font-size="12.5">Software engineering · Databases</text>
+</g>
+<g class="fade" style="animation-delay:0.75s">
+  <rect class="card" x="608" y="70" width="268" height="150" rx="12"/>
+  <path d="M628 102 v-8 a4 4 0 0 1 4-4 h34 l8 10 h40 a4 4 0 0 1 4 4 v6 z" fill="#d29922" opacity="0.9"/>
+  <text class="mono" x="628" y="138" font-size="15.5" font-weight="700" fill="#4493f8">car-management</text>
+  <text class="muted" x="628" y="164" font-size="13.5">Car management application</text>
+  <circle cx="634" cy="196" r="6" fill="#39d353"/>
+  <text class="muted mono" x="648" y="201" font-size="12.5">CRUD · Databases · OOP</text>
+</g>
+</svg>

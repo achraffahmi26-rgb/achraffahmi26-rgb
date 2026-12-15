@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-label="About Achraf Fahmi, terminal style">
+
+<style>
+  .bg { fill: #0d1117; }
+  .card { fill: #161b22; stroke: #30363d; }
+  .txt { fill: #e6edf3; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .muted { fill: #8b949e; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SF Mono', Consolas, monospace; }
+  .sq { opacity: 0; animation: pop .35s ease forwards; }
+  .fade { opacity: 0; animation: pop .7s ease forwards; }
+  .float { animation: floaty 5s ease-in-out infinite alternate; }
+  .pulse { animation: pulse 2.6s ease-in-out infinite; }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  .role { opacity: 0; animation: rolecycle 9s ease infinite; }
+  .scan { animation: scan 3.2s ease-in-out infinite alternate; }
+  @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-9px); } }
+  @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+  @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
+  @keyframes rolecycle { 0% { opacity: 0; transform: translateY(8px);} 6%,30% { opacity: 1; transform: translateY(0);} 36%,100% { opacity: 0; transform: translateY(-8px);} }
+  @keyframes scan { from { transform: translateX(0); opacity: .0;} 15% {opacity:.55;} 85% {opacity:.55;} to { transform: translateX(560px); opacity: 0;} }
+  @media (prefers-color-scheme: light) {
+    .bg { fill: #ffffff; } .card { fill: #f6f8fa; stroke: #d0d7de; }
+    .txt { fill: #1f2328; } .muted { fill: #59636e; }
+  }
+</style>
+
+<rect class="bg" width="900" height="392" rx="16"/>
+<rect class="card" x="28" y="24" width="844" height="344" rx="12"/>
+<circle cx="56" cy="52" r="7" fill="#f85149"/><circle cx="80" cy="52" r="7" fill="#d29922"/><circle cx="104" cy="52" r="7" fill="#39d353"/>
+<text class="muted mono" x="450" y="57" font-size="13.5" text-anchor="middle">achraf@emsi: ~/profile</text>
+<line x1="28" y1="72" x2="872" y2="72" stroke="#30363d"/>
+<g class="fade" style="animation-delay:0.30s">
+  <text class="mono" x="56" y="104" font-size="15.5" fill="#39d353">$ whoami</text>
+  <text class="mono txt" x="56" y="128" font-size="14.5" opacity="0.92">achraf_fahmi — engineering student, Casablanca</text>
+</g>
+<g class="fade" style="animation-delay:0.85s">
+  <text class="mono" x="56" y="156" font-size="15.5" fill="#39d353">$ cat focus.txt</text>
+  <text class="mono txt" x="56" y="180" font-size="14.5" opacity="0.92">artificial intelligence · data science · software development</text>
+</g>
+<g class="fade" style="animation-delay:1.40s">
+  <text class="mono" x="56" y="208" font-size="15.5" fill="#39d353">$ ls projects/</text>
+  <text class="mono txt" x="56" y="232" font-size="14.5" opacity="0.92">tax-revenue-tracker/  hospital-management/  car-management/</text>
+</g>
+<g class="fade" style="animation-delay:1.95s">
+  <text class="mono" x="56" y="260" font-size="15.5" fill="#39d353">$ ./certificates --count</text>
+  <text class="mono txt" x="56" y="284" font-size="14.5" opacity="0.92">7 verified on Coursera — Python · C++ · JavaScript · SE</text>
+</g>
+<g class="fade" style="animation-delay:2.50s">
+  <text class="mono" x="56" y="312" font-size="15.5" fill="#39d353">$ git status</text>
+  <text class="mono txt" x="56" y="336" font-size="14.5" opacity="0.92">on branch main — building in public, one commit at a time</text>
+</g>
+<text class="mono" x="56" y="372" font-size="15.5" fill="#39d353">$ <tspan class="blink">&#9608;</tspan></text>
+</svg>
