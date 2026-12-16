@@ -1,54 +1,121 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-label="About Achraf Fahmi, terminal style">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-label="About Achraf Fahmi, mission telemetry">
 
 <style>
-  .bg { fill: #0d1117; }
-  .card { fill: #161b22; stroke: #30363d; }
-  .txt { fill: #e6edf3; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
-  .muted { fill: #8b949e; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .bg { fill: #0a120e; }
+  .panel { fill: #101c15; stroke: #24402f; }
+  .txt { fill: #e8f3ec; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .muted { fill: #93a89b; font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, 'SF Mono', Consolas, monospace; }
   .sq { opacity: 0; animation: pop .35s ease forwards; }
-  .fade { opacity: 0; animation: pop .7s ease forwards; }
-  .float { animation: floaty 5s ease-in-out infinite alternate; }
+  .fade { opacity: 0; animation: pop .8s ease forwards; }
   .pulse { animation: pulse 2.6s ease-in-out infinite; }
   .blink { animation: blink 1.1s steps(1) infinite; }
   .role { opacity: 0; animation: rolecycle 9s ease infinite; }
-  .scan { animation: scan 3.2s ease-in-out infinite alternate; }
+  .orbit { transform-origin: 450px 190px; animation: spin 26s linear infinite; }
+  .orbit-r { transform-origin: 450px 190px; animation: spinr 38s linear infinite; }
+  .dash { stroke-dasharray: 5 9; animation: dashmove 3.2s linear infinite; }
+  .twinkle { animation: twinkle 2.8s ease-in-out infinite; }
+  .bar { transform-origin: left center; animation: grow 1.6s ease forwards; }
+  .float { animation: floaty 5s ease-in-out infinite alternate; }
+  .scan { animation: scan 4s ease-in-out infinite alternate; }
   @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-9px); } }
-  @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+  @keyframes pulse { 0%,100% { opacity: .3; } 50% { opacity: 1; } }
   @keyframes blink { 0%,55% { opacity: 1; } 56%,100% { opacity: 0; } }
-  @keyframes rolecycle { 0% { opacity: 0; transform: translateY(8px);} 6%,30% { opacity: 1; transform: translateY(0);} 36%,100% { opacity: 0; transform: translateY(-8px);} }
-  @keyframes scan { from { transform: translateX(0); opacity: .0;} 15% {opacity:.55;} 85% {opacity:.55;} to { transform: translateX(560px); opacity: 0;} }
+  @keyframes rolecycle { 0% { opacity: 0; transform: translateY(9px);} 6%,30% { opacity: 1; transform: translateY(0);} 36%,100% { opacity: 0; transform: translateY(-9px);} }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes spinr { to { transform: rotate(-360deg); } }
+  @keyframes dashmove { to { stroke-dashoffset: -56; } }
+  @keyframes twinkle { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  @keyframes floaty { from { transform: translateY(0); } to { transform: translateY(-8px); } }
+  @keyframes scan { from { transform: translateX(0); opacity: 0; } 15% { opacity: .5; } 85% { opacity: .5; } to { transform: translateX(800px); opacity: 0; } }
   @media (prefers-color-scheme: light) {
-    .bg { fill: #ffffff; } .card { fill: #f6f8fa; stroke: #d0d7de; }
-    .txt { fill: #1f2328; } .muted { fill: #59636e; }
+    .bg { fill: #f4f1e8; } .panel { fill: #fffdf6; stroke: #d8cfb8; }
+    .txt { fill: #1c2a20; } .muted { fill: #5d6f61; }
   }
 </style>
 
 <rect class="bg" width="900" height="392" rx="16"/>
-<rect class="card" x="28" y="24" width="844" height="344" rx="12"/>
-<circle cx="56" cy="52" r="7" fill="#f85149"/><circle cx="80" cy="52" r="7" fill="#d29922"/><circle cx="104" cy="52" r="7" fill="#39d353"/>
-<text class="muted mono" x="450" y="57" font-size="13.5" text-anchor="middle">achraf@emsi: ~/profile</text>
-<line x1="28" y1="72" x2="872" y2="72" stroke="#30363d"/>
+<circle cx="344" cy="368" r="1.9" fill="#f2b33d" class="twinkle" style="animation-delay:0.16s"/>
+<circle cx="309" cy="145" r="1.3" fill="#7ee2b8" class="twinkle" style="animation-delay:0.82s"/>
+<circle cx="80" cy="131" r="1.3" fill="#e8f3ec" class="twinkle" style="animation-delay:2.20s"/>
+<circle cx="460" cy="108" r="1.5" fill="#f2b33d" class="twinkle" style="animation-delay:0.74s"/>
+<circle cx="687" cy="184" r="1.2" fill="#e8f3ec" class="twinkle" style="animation-delay:0.84s"/>
+<circle cx="790" cy="121" r="1.6" fill="#f2b33d" class="twinkle" style="animation-delay:0.86s"/>
+<circle cx="841" cy="232" r="1.6" fill="#7ee2b8" class="twinkle" style="animation-delay:0.31s"/>
+<circle cx="716" cy="338" r="0.9" fill="#e8f3ec" class="twinkle" style="animation-delay:0.13s"/>
+<circle cx="216" cy="275" r="1.5" fill="#e8f3ec" class="twinkle" style="animation-delay:0.21s"/>
+<circle cx="204" cy="227" r="1.5" fill="#f2b33d" class="twinkle" style="animation-delay:0.65s"/>
+<circle cx="426" cy="304" r="1.2" fill="#c86dd7" class="twinkle" style="animation-delay:1.62s"/>
+<circle cx="803" cy="17" r="0.9" fill="#c86dd7" class="twinkle" style="animation-delay:0.82s"/>
+<circle cx="524" cy="66" r="1.7" fill="#f2b33d" class="twinkle" style="animation-delay:2.20s"/>
+<circle cx="22" cy="88" r="1.0" fill="#f2b33d" class="twinkle" style="animation-delay:0.14s"/>
+<circle cx="607" cy="173" r="2.1" fill="#c86dd7" class="twinkle" style="animation-delay:2.62s"/>
+<circle cx="467" cy="218" r="1.0" fill="#7ee2b8" class="twinkle" style="animation-delay:1.88s"/>
+<circle cx="606" cy="50" r="1.5" fill="#e8f3ec" class="twinkle" style="animation-delay:2.71s"/>
+<circle cx="314" cy="106" r="1.8" fill="#e8f3ec" class="twinkle" style="animation-delay:0.82s"/>
+<circle cx="523" cy="63" r="1.6" fill="#7ee2b8" class="twinkle" style="animation-delay:1.50s"/>
+<circle cx="321" cy="129" r="1.4" fill="#c86dd7" class="twinkle" style="animation-delay:0.85s"/>
+<circle cx="691" cy="250" r="1.1" fill="#f2b33d" class="twinkle" style="animation-delay:2.18s"/>
+<circle cx="221" cy="12" r="1.0" fill="#7ee2b8" class="twinkle" style="animation-delay:1.68s"/>
+<circle cx="331" cy="170" r="1.6" fill="#c86dd7" class="twinkle" style="animation-delay:0.37s"/>
+<circle cx="613" cy="231" r="1.8" fill="#7ee2b8" class="twinkle" style="animation-delay:0.87s"/>
+<circle cx="604" cy="361" r="1.2" fill="#e8f3ec" class="twinkle" style="animation-delay:1.44s"/>
+<circle cx="824" cy="133" r="1.1" fill="#f2b33d" class="twinkle" style="animation-delay:0.49s"/>
+<circle cx="810" cy="307" r="1.4" fill="#f2b33d" class="twinkle" style="animation-delay:1.41s"/>
+<circle cx="68" cy="326" r="1.2" fill="#7ee2b8" class="twinkle" style="animation-delay:2.50s"/>
+<circle cx="61" cy="151" r="1.5" fill="#c86dd7" class="twinkle" style="animation-delay:2.47s"/>
+<circle cx="487" cy="304" r="0.9" fill="#e8f3ec" class="twinkle" style="animation-delay:0.89s"/>
+<circle cx="261" cy="129" r="1.8" fill="#f2b33d" class="twinkle" style="animation-delay:1.66s"/>
+<circle cx="178" cy="138" r="0.8" fill="#e8f3ec" class="twinkle" style="animation-delay:1.65s"/>
+<circle cx="254" cy="193" r="1.9" fill="#e8f3ec" class="twinkle" style="animation-delay:0.85s"/>
+<circle cx="203" cy="137" r="1.8" fill="#7ee2b8" class="twinkle" style="animation-delay:0.63s"/>
+<rect class="panel" x="28" y="24" width="844" height="344" rx="12"/>
+<rect x="28" y="24" width="6" height="344" rx="3" fill="#f2b33d"/>
+<text class="mono" x="56" y="58" font-size="14" letter-spacing="3" fill="#f2b33d">TELEMETRY</text>
+<text class="muted mono" x="844" y="58" font-size="12.5" text-anchor="end">achraf@emsi: ~/mission</text>
+<line x1="48" y1="72" x2="852" y2="72" stroke="#24402f"/>
+<rect x="48" y="72" width="2" height="276" fill="#2ea86b" opacity="0.35" class="scan"/>
 <g class="fade" style="animation-delay:0.30s">
-  <text class="mono" x="56" y="104" font-size="15.5" fill="#39d353">$ whoami</text>
-  <text class="mono txt" x="56" y="128" font-size="14.5" opacity="0.92">achraf_fahmi — engineering student, Casablanca</text>
+  <circle cx="64" cy="99" r="5" fill="#2ea86b" class="pulse" style="animation-delay:0.0s"/>
+  <text class="mono" x="84" y="104" font-size="13" letter-spacing="2" fill="#2ea86b">MISSION</text>
+  <text class="txt" x="84" y="127" font-size="15">build complete web apps — interface, API, database</text>
 </g>
-<g class="fade" style="animation-delay:0.85s">
-  <text class="mono" x="56" y="156" font-size="15.5" fill="#39d353">$ cat focus.txt</text>
-  <text class="mono txt" x="56" y="180" font-size="14.5" opacity="0.92">artificial intelligence · data science · software development</text>
+<g class="fade" style="animation-delay:0.70s">
+  <circle cx="64" cy="149" r="5" fill="#c86dd7" class="pulse" style="animation-delay:0.5s"/>
+  <text class="mono" x="84" y="154" font-size="13" letter-spacing="2" fill="#c86dd7">BASE</text>
+  <text class="txt" x="84" y="177" font-size="15">EMSI Casablanca — IIR, AI &amp; Data Management, 4th year</text>
+</g>
+<g class="fade" style="animation-delay:1.10s">
+  <circle cx="64" cy="199" r="5" fill="#f2b33d" class="pulse" style="animation-delay:1.0s"/>
+  <text class="mono" x="84" y="204" font-size="13" letter-spacing="2" fill="#f2b33d">LAST MISSION</text>
+  <text class="txt" x="84" y="227" font-size="15">Main Service, July 2026 — full CRM + 57-page report</text>
+</g>
+<g class="fade" style="animation-delay:1.50s">
+  <circle cx="64" cy="249" r="5" fill="#7ee2b8" class="pulse" style="animation-delay:1.5s"/>
+  <text class="mono" x="84" y="254" font-size="13" letter-spacing="2" fill="#7ee2b8">CERTIFICATES</text>
+  <text class="txt" x="84" y="277" font-size="15">8 verified on Coursera — Python · ML · C++ · JS · SE</text>
+</g>
+<g class="fade" style="animation-delay:1.90s">
+  <circle cx="64" cy="299" r="5" fill="#f2b33d" class="pulse" style="animation-delay:2.0s"/>
+  <text class="mono" x="84" y="304" font-size="13" letter-spacing="2" fill="#f2b33d">STATUS</text>
+  <text class="txt" x="84" y="327" font-size="15">open to internship opportunities</text>
+</g>
+<line x1="612" y1="92" x2="612" y2="336" stroke="#24402f"/>
+<g class="fade" style="animation-delay:0.60s">
+  <text class="mono muted" x="640" y="118" font-size="12" letter-spacing="2">BUILD</text>
+  <rect x="640" y="128" width="200" height="10" rx="5" fill="#1d2b21"/>
+  <rect x="640" y="128" width="184" height="10" rx="5" fill="#2ea86b" class="bar" style="animation-delay:0.80s"/>
+</g>
+<g class="fade" style="animation-delay:1.00s">
+  <text class="mono muted" x="640" y="192" font-size="12" letter-spacing="2">DATA</text>
+  <rect x="640" y="202" width="200" height="10" rx="5" fill="#1d2b21"/>
+  <rect x="640" y="202" width="168" height="10" rx="5" fill="#c86dd7" class="bar" style="animation-delay:1.20s"/>
 </g>
 <g class="fade" style="animation-delay:1.40s">
-  <text class="mono" x="56" y="208" font-size="15.5" fill="#39d353">$ ls projects/</text>
-  <text class="mono txt" x="56" y="232" font-size="14.5" opacity="0.92">tax-revenue-tracker/  hospital-management/  car-management/</text>
+  <text class="mono muted" x="640" y="266" font-size="12" letter-spacing="2">SHIP</text>
+  <rect x="640" y="276" width="200" height="10" rx="5" fill="#1d2b21"/>
+  <rect x="640" y="276" width="176" height="10" rx="5" fill="#f2b33d" class="bar" style="animation-delay:1.60s"/>
 </g>
-<g class="fade" style="animation-delay:1.95s">
-  <text class="mono" x="56" y="260" font-size="15.5" fill="#39d353">$ ./certificates --count</text>
-  <text class="mono txt" x="56" y="284" font-size="14.5" opacity="0.92">7 verified on Coursera — Python · C++ · JavaScript · SE</text>
-</g>
-<g class="fade" style="animation-delay:2.50s">
-  <text class="mono" x="56" y="312" font-size="15.5" fill="#39d353">$ git status</text>
-  <text class="mono txt" x="56" y="336" font-size="14.5" opacity="0.92">on branch main — building in public, one commit at a time</text>
-</g>
-<text class="mono" x="56" y="372" font-size="15.5" fill="#39d353">$ <tspan class="blink">&#9608;</tspan></text>
+<text class="mono muted" x="640" y="352" font-size="12">signal: strong &#183; coffee: nominal</text>
 </svg>
