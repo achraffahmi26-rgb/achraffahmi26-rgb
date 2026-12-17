@@ -11,7 +11,7 @@
 Fourth-year Computer and Network Engineering student (IIR, AI & Data Management) at **EMSI Casablanca**, specialised in **full-stack web development** and database design. I build complete applications — interface, API, and database — and I am **open to internship opportunities**.
 
 - **Location:** Casablanca, Morocco
-- **Portfolio:** [achraf-fahmi.vercel.app](https://achraf-fahmi.vercel.app)
+- **Portfolio:** [achraf-fahmi.me](https://achraf-fahmi.me)
 - **LinkedIn:** [achraf-fahmi](https://www.linkedin.com/in/achraf-fahmi-009781311)
 - **Email:** achraffahmi26@gmail.com
 
