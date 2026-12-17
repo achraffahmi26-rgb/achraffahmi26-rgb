@@ -25,12 +25,16 @@ Built a complete full-stack CRM: companies, clients, orders, invoices, tasks, an
 
 | Project | What it does | Stack |
 |---|---|---|
-| **CRM Full-Stack** | Commercial management with user roles, invoicing, and reports | React · Node.js · Express · MySQL · JWT |
+| **[CRM Full-Stack](https://github.com/achraffahmi26-rgb/crm-fullstack)** | Commercial management with user roles, invoicing, and reports | React · Node.js · Express · MySQL · JWT |
+| **[Student Portal — EMSI](https://github.com/achraffahmi26-rgb/Student_Portal)** | Academic portal for students, teachers, and admins: timetable, grades, absences, QR-code attendance, and an AI assistant | Node.js · Express · React · TypeScript · PostgreSQL |
 | **[CentreFormation](https://github.com/achraffahmi26-rgb/CentreFormation)** | Training-centre management: room conflicts, capacity rules, enrolments, role-based access, 19 automated tests | ASP.NET Core · EF Core · SQLite · xUnit |
-| **Portail de gestion pédagogique** | Complete management platform for students and teachers | Node.js · Express · React · TypeScript · PostgreSQL |
-| **Portfolio — Othman Moukawim** | Live showcase site for a Casablanca graphic designer | Web design · Vercel |
-| **Portfolio — Ayoub Zouine** | Live personal portfolio site | React · TypeScript · Vercel |
-| **My Manager Hospital** | Hospital management with dashboards and charts | JavaScript · jQuery · Chart.js |
+| **[TaxCollector](https://github.com/achraffahmi26-rgb/TaxCollector)** | Tax-revenue tracking with dashboards and monthly statistics | Django · Python · Bootstrap |
+| **[SNEAKPEAK](https://github.com/achraffahmi26-rgb/SNEAKPEAK)** | Sneaker store with catalogue, cart, and cash on delivery | JavaScript · HTML · CSS |
+| **[Portfolio — Othman Moukawim](https://othman-portfolio-lovat.vercel.app/)** | Live showcase site for a Casablanca graphic designer | React · TypeScript · Vercel |
+| **[Portfolio — Ayoub Zouine](https://ayoub-zouine-ivory.vercel.app/)** | Live personal portfolio site | React · TypeScript · Vercel |
+| **[My Manager Hospital](https://github.com/achraffahmi26-rgb/my-manager-hospital)** | Hospital management with dashboards and charts | JavaScript · jQuery · Chart.js |
+
+Also: [Catalogue EMSI](https://github.com/achraffahmi26-rgb/emsi-catalogue) (Expo · React Native) · [Car Admin](https://github.com/achraffahmi26-rgb/Car-Admin) · [The Record Index](https://github.com/achraffahmi26-rgb/my-crud-page)
 
 <p align="center">
   <img src="projects.svg" alt="Missions: CRM full-stack, CentreFormation, pedagogical portal" width="900"/>
